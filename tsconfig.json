@@ -1,0 +1,17 @@
+import type { Config } from 'tailwindcss';
+
+const config: Config = {
+  content: ['./app/**/*.{js,ts,jsx,tsx}', './components/**/*.{js,ts,jsx,tsx}', './lib/**/*.{js,ts,jsx,tsx}'],
+  theme: {
+    extend: {
+      colors: {
+        blush: '#e7a6c2',
+        ink: '#132033',
+        soft: '#f8f5fb'
+      }
+    }
+  },
+  plugins: []
+};
+
+export default config;
